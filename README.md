@@ -73,3 +73,9 @@ Open `Project(20261224-054206).ipynb` in Google Colab or another Jupyter environ
 - **Data persistence** depends on the runtime’s SQLite database. Resetting a temporary Colab runtime can erase accounts and chat history.
 - **Public hosting** requires disabling demo OTP disclosure, configuring a private Flask session secret, and removing tunnel credentials from notebook cells and saved outputs.
 - **Evaluation** requires labeled questions, recordings, and crop images. The supplied notebook contains the application code but does not include a reproducible accuracy benchmark.
+## Demo link For project
+**[🌱 Try the live FarmCompanion demo](https://farmcompanion-demo.onrender.com/)**
+
+Ask a farming question, upload a crop photo, or share a voice recording.
+The hosted demo uses Gemini. This repository contains our original
+implementation using LLaVA, Whisper, and MarianMT.
